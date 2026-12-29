@@ -1,0 +1,8 @@
+{
+  "hero": "assets/TSL-LASIBERRY-HERO-765x1024.webp",
+  "productFacts": "assets/lasiberry-bottle-facts.webp",
+  "packages": { "2 bottles": "assets/2-frascos-9-1024x1024.webp", "3 bottles": "assets/3-frascos-FREE-SHIPING-10-1024x1024.webp", "6 bottles": "assets/6-frascos-MOST-POPULAR-11-1024x1024.webp" },
+  "ingredients": { "Lutein": "assets/Lutein-1024x1024.webp", "Zeaxanthin": "assets/Zeaxanthin-1024x1024.webp", "Bilberry Extract": "assets/Bilberry-Extract-1024x1024.webp", "Eyebright Extract": "assets/Eyebright-1024x1024.webp", "Vitamin A": "assets/magnific_vitamin-a-use-the-provide_y6F1fM3PW9-1024x1024.webp" },
+  "bonuses": { "The Eye Health Kitchen": "assets/The-Eye-Health-Kitchen.webp", "The Digital Eye Defense Protocol": "assets/the-digital-eye-defense.webp", "Vision Clarity Challenge 10 Days": "assets/mokup_de_livro-1-1.webp", "Personalized Usage Guide": "assets/Medica-765x1024.webp" },
+  "other": "Other supplied assets include five unnamed layer/background graphics, Agrupar-1, three people photos, polaroid-desktop, and fda/gmo/gmp/nat/usa graphics. Certification and manufacturing badges are not used because independent verification and exact meaning are unavailable."
+}

@@ -1,0 +1,9 @@
+{
+  "verifiedDate": "2026-12-29",
+  "currency": "USD",
+  "packages": [
+    { "key": "basic", "name": "Basic Package", "bottles": 2, "supply": "60-day supply", "perBottle": 79, "total": 158, "shipping": "Additional shipping charges", "image": "2-frascos-9-1024x1024.webp" },
+    { "key": "good", "name": "Good Value Package", "bottles": 3, "supply": "90-day supply", "perBottle": 69, "total": 207, "shipping": "Free US shipping", "image": "3-frascos-FREE-SHIPING-10-1024x1024.webp" },
+    { "key": "best", "name": "Best Value Package", "bottles": 6, "supply": "180-day supply", "perBottle": 49, "total": 294, "shipping": "Free US shipping", "image": "6-frascos-MOST-POPULAR-11-1024x1024.webp" }
+  ]
+}

@@ -1,0 +1,4 @@
+const toggle=document.querySelector('.menu-toggle');
+const nav=document.querySelector('#primary-nav');
+if(toggle&&nav){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle.setAttribute('aria-expanded','false');nav.classList.remove('open')}})}
+document.addEventListener('click',e=>{const link=e.target.closest('[data-event]');if(!link)return;const payload={event:link.dataset.event,placement:link.dataset.event,page_path:location.pathname,package_context:link.dataset.package||'unspecified'};if(typeof window.gtag==='function')window.gtag('event',payload.event,payload);else if(Array.isArray(window.dataLayer))window.dataLayer.push({event:payload.event,...payload})});
