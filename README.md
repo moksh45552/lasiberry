@@ -1,6 +1,6 @@
 # Lasiberry Guide
 
-Static multi-page affiliate information site built with Node.js, semantic HTML, CSS, and minimal vanilla JavaScript. All public content is generated at build time into `dist/`.
+Official Lasiberry product website built with Node.js, semantic HTML, CSS, and minimal vanilla JavaScript. All public content is generated at build time into `dist/`.
 
 The homepage visual hierarchy follows the Achoxen reference screenshot supplied for this project, while using Lasiberry-specific content and product assets.
 
@@ -18,7 +18,7 @@ All commercial links use the affiliate URL in `config/site.json`. Google Tag Man
 
 ## Content and evidence
 
-This is an independent affiliate resource, not the manufacturer. Product-specific clinical evidence was not identified on the reviewed merchant page. The reference Achoxen site was inaccessible to the available inspector; see `docs/source-register.md`. Prices, serving directions, bonus eligibility, and refund advertising are dated observations and must be checked at the merchant before purchase.
+This site is operated by the Lasiberry manufacturer. Purchase links open the Lasiberry checkout and preserve affiliate/campaign tracking parameters, which may result in referral compensation. Product-specific clinical evidence was not identified on the reviewed product page. The reference Achoxen site itself was inaccessible to the inspector; the homepage styling follows the screenshot supplied for this project. Prices, serving directions, bonus eligibility, and refund advertising are dated observations and should be confirmed at checkout.
 
 ## Render
 
