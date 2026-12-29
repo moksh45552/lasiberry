@@ -2,6 +2,8 @@
 
 Static multi-page affiliate information site built with Node.js, semantic HTML, CSS, and minimal vanilla JavaScript. All public content is generated at build time into `dist/`.
 
+The homepage visual hierarchy follows the Achoxen reference screenshot supplied for this project, while using Lasiberry-specific content and product assets.
+
 ## Build
 
 Run `npm run build`. Publish `dist` on Render Static Sites. Run `npm run validate` for local structural checks.

@@ -9,4 +9,4 @@
 - Canter & Ernst, systematic review of bilberry and night vision: https://pubmed.ncbi.nlm.nih.gov/14711439/
 - Ozawa et al., randomized trial of standardized bilberry extract and accommodation after visual display tasks: https://pubmed.ncbi.nlm.nih.gov/32106548/
 
-Reference limitation: Achoxen.com could not be accessed through the available web inspection tool, so its DOM, CSS, scripts, and responsive behavior could not be confirmed. The site uses a restrained editorial/product layout rather than claiming an exact recreation.
+Reference limitation and design basis: the user supplied a full-page Achoxen screenshot on 2026-12-29. The homepage now follows its visible hierarchy: bright blue navigation, bottle-led hero, full-width blue section title bars, compact evidence/trust cards, repeated package cards, review and benefit sections, a light blue comparison area, FAQ, and deep blue footer. Achoxen.com itself could not be accessed through the available inspector, so its DOM, CSS, scripts, and exact responsive breakpoints remain unverified. Lasiberry-specific copy and local Lasiberry assets are used.

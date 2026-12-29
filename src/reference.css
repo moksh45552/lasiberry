@@ -1,0 +1,76 @@
+/* Lasiberry's product-page layout, informed by the supplied Achoxen screenshot. */
+:root{--forest:#07588d;--forest-deep:#064b78;--berry:#198e70;--berry-soft:#eaf5f8;--cream:#fff;--paper:#fff;--ink:#202b35;--muted:#536776;--line:#d4e0e8;--gold:#f1c44c;--shadow:0 4px 16px rgba(7,69,111,.12)}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#202b35;font-size:18px;line-height:1.65}
+.site-header{background:#168fd0;border-bottom:4px solid #0874b4}
+.nav-wrap{min-height:64px}
+.brand{font-size:21px}
+.brand-mark{border-color:#fff;color:#fff;width:34px;height:34px}
+.brand-light{color:#e4f6ff}
+.site-header nav a{font-size:14px}
+.site-header nav .nav-buy{background:#76c943;color:#102c18;border-radius:3px;padding:9px 15px}
+.site-header nav .nav-buy:hover{background:#91dc5d}
+.page-intro h1{font-size:34px;color:#064b78}
+.page:has(>section.hero){display:flex;flex-direction:column}
+.page:has(>section.hero)>section[data-section="hero"]{order:1}
+.page:has(>section.hero)>section[data-section="what"]{order:2}
+.page:has(>section.hero)>section[data-section="why"]{order:3}
+.page:has(>section.hero)>section[data-section="evidence"]{order:4}
+.page:has(>section.hero)>section[data-section="how"]{order:5}
+.page:has(>section.hero)>section[data-section="pricing"]{order:6}
+.page:has(>section.hero)>section[data-section="reviews"]{order:7}
+.page:has(>section.hero)>section[data-section="benefits"]{order:8}
+.page:has(>section.hero)>section[data-section="bonuses"]{order:9}
+.page:has(>section.hero)>section[data-section="ingredients"]{order:10}
+.page:has(>section.hero)>section[data-section="understanding"]{order:11}
+.page:has(>section.hero)>section[data-section="who"]{order:12}
+.page:has(>section.hero)>section[data-section="dosage"]{order:13}
+.page:has(>section.hero)>section[data-section="pros"]{order:14}
+.page:has(>section.hero)>section[data-section="compare"]{order:15}
+.page:has(>section.hero)>section[data-section="buy"]{order:16}
+.page:has(>section.hero)>section[data-section="faq"]{order:17}
+.page:has(>section.hero)>section[data-section="final"]{order:18}
+.page h2{font-size:25px;letter-spacing:0;color:white}
+.page section:not(.hero):not(.final-cta)>h2{background:#07588d;color:#fff;text-align:center;width:100vw;margin:38px 0 21px calc(50% - 50vw);padding:11px max(20px,calc((100vw - var(--max))/2));font-size:23px;line-height:1.3}
+.page h3{color:#07588d}
+.eyebrow{color:#0879b6}
+.lead{color:#364e5c}
+.hero{grid-template-columns:.9fr 1.1fr;background:#fff;border-radius:0;padding:22px 15px 32px;gap:28px;border-bottom:1px solid #d9e5eb;margin-top:0}
+.hero-product{grid-column:1;grid-row:1;width:min(100%,390px);max-height:440px}
+.hero>div{grid-column:2;grid-row:1}
+.hero h1{font-size:36px;color:#064b78;letter-spacing:-.025em}
+.hero .lead{font-size:19px}
+.check-list li:before{color:#138b6d}
+.button{background:#1287bd;border-radius:3px;box-shadow:0 3px 0 #075b87}
+.button:hover{background:#086d9c}
+.disclosure{background:#eff6f8;border-left-color:#39a7d7}
+.split{background:#fff;gap:32px;margin:26px 0 36px}
+.split img{max-height:360px}
+.soft{background:#fff;border-radius:0;padding:20px 24px;margin:20px 0 30px}
+.page section:nth-of-type(even):not(.hero):not(.final-cta){background:#f2f7fa}
+.page section:nth-of-type(even):not(.hero):not(.final-cta)>h2{margin-top:0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:15px auto 32px;max-width:950px}
+.trust-grid article{background:#f2f5f7;border:1px solid #dce6ec;padding:17px 15px;text-align:center;min-height:150px}
+.trust-grid strong{display:block;color:#07588d;font-size:18px;line-height:1.35;margin-bottom:8px}
+.trust-grid p{font-size:15px;line-height:1.5;margin:0}
+.ingredient-grid{gap:16px}
+.ingredient-card{border-radius:4px;box-shadow:none;background:#f4f7f9;border-color:#dbe5eb}
+.price-grid{gap:15px}
+.price-card{border-radius:4px;box-shadow:0 3px 11px rgba(0,60,100,.13);border-top:5px solid #087bb5}
+.price-card.featured{border-color:#21a887;transform:translateY(-4px)}
+.price-card .price{color:#0575ac}
+.faq-list details{border-bottom-color:#d6e3eb}
+.faq-list summary{color:#07588d;font-size:17px}
+.page th{background:#e8f2f7;color:#064b78}
+.page table{font-size:15px}
+.final-cta{background:#07588d;border-radius:0;margin:45px calc(50% - 50vw) 0;padding:30px max(22px,calc((100vw - var(--max))/2)) 38px}
+.final-cta>img{display:block;width:auto;height:245px;max-width:100%;object-fit:contain;margin:0 auto 16px}
+.final-cta .button{background:#73c943;color:#14321b;box-shadow:0 3px 0 #4f9630}
+.final-cta .button:hover{background:#8ddd5c}
+.site-footer{background:#064b78;padding-top:35px}
+.footer-grid h2{color:#bfe6f5}
+.footer-grid a:hover{color:#fff}
+.site-footer .disclosure{background:#eaf5f8;color:#233946;border-left-color:#64c8e9}
+.mobile-buy a{border-radius:3px;background:#1388b9}
+.breadcrumbs{margin-top:14px}
+@media(max-width:900px){.site-header nav{background:#0879b6;top:64px}.hero{grid-template-columns:.82fr 1.18fr;padding:20px 8px;gap:15px}.hero-product{max-height:350px}.hero h1{font-size:31px}.trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.page section:nth-of-type(even):not(.hero):not(.final-cta)>h2{margin-top:0}}
+@media(max-width:620px){.site-header{border-bottom-width:3px}.nav-wrap{min-height:61px}.site-header nav{top:61px}.hero{grid-template-columns:1fr;text-align:left;padding:12px 2px 24px;gap:6px}.hero-product{grid-column:1;grid-row:1;max-height:275px;width:auto}.hero>div{grid-column:1;grid-row:2}.hero h1{font-size:31px;line-height:1.16}.hero .lead{font-size:18px}.page section:not(.hero):not(.final-cta)>h2{font-size:21px;margin-top:29px;padding:10px 18px}.page section:nth-of-type(even):not(.hero):not(.final-cta)>h2{margin-top:0}.trust-grid{gap:10px}.trust-grid article{min-height:0;padding:14px 11px}.trust-grid strong{font-size:16px}.trust-grid p{font-size:14px}.split{grid-template-columns:1fr;gap:10px}.soft{padding:17px 15px}.price-card{grid-template-columns:105px 1fr}.price-card img{height:136px}.final-cta{padding:25px 20px 32px}.final-cta>img{height:205px}.page-intro h1{font-size:30px}}
